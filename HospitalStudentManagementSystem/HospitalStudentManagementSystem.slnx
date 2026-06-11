@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HospitalStudentManagementSystem/HospitalStudentManagementSystem.vbproj" />
+  <Project Path="Management Sytem/Management Sytem.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
